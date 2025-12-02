@@ -28,7 +28,6 @@ Digital Capsule/
 
 ## Video Walkthrough of the project
 
-https://youtu.be/Ir0I3pwJPMI
 
 ## Features
 
