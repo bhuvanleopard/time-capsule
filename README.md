@@ -26,8 +26,6 @@ Digital Capsule/
 │  └─ App.jsx
 ```
 
-## Video Walkthrough of the project
-
 
 ## Features
 
@@ -53,8 +51,8 @@ Clone the repository and install dependencies for both frontend and backend.
 # Clone repo
 
 ```bash
-git clone https://github.com/yogitaj-30/Digital-Time-Capsule.git
-cd Digital-Time-Capsule
+git clone https://github.com/bhuvanleopard/time-capsule.git
+cd time-capsule
 ```
 
 ### Frontend
